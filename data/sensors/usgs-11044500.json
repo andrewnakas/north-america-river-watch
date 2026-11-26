@@ -1,0 +1,19 @@
+{
+  "id": "usgs:11044500",
+  "key": "11044500",
+  "network": "USGS",
+  "country": "US",
+  "stationId": "11044500",
+  "name": "SANTA MARGARITA R NR FALLBROOK CA",
+  "waterbody": "SANTA MARGARITA R NR FALLBROOK CA",
+  "state": "CA",
+  "latitude": 33.398364,
+  "longitude": -117.263092,
+  "forecast": false,
+  "realtime": true,
+  "noaaLid": null,
+  "noaaForecast": false,
+  "slug": "usgs-11044500",
+  "noaaForecastPath": null,
+  "generatedAt": "2026-11-26T20:18:55.243Z"
+}

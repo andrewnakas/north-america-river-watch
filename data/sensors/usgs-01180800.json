@@ -1,0 +1,19 @@
+{
+  "id": "usgs:01180800",
+  "key": "01180800",
+  "network": "USGS",
+  "country": "US",
+  "stationId": "01180800",
+  "name": "WALKER BROOK NEAR BECKET CENTER, MA",
+  "waterbody": "WALKER BROOK NEAR BECKET CENTER, MA",
+  "state": "MA",
+  "latitude": 42.263592,
+  "longitude": -73.046194,
+  "forecast": false,
+  "realtime": true,
+  "noaaLid": null,
+  "noaaForecast": false,
+  "slug": "usgs-01180800",
+  "noaaForecastPath": null,
+  "generatedAt": "2026-11-26T20:18:55.314Z"
+}

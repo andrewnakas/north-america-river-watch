@@ -1,0 +1,19 @@
+{
+  "id": "usgs:03191982",
+  "key": "03191982",
+  "network": "USGS",
+  "country": "US",
+  "stationId": "03191982",
+  "name": "GAULEY RIVER BELOW RICH CREEK AT JODIE, WV",
+  "waterbody": "GAULEY RIVER BELOW RICH CREEK AT JODIE, WV",
+  "state": "WV",
+  "latitude": 38.226761,
+  "longitude": -81.153156,
+  "forecast": false,
+  "realtime": true,
+  "noaaLid": null,
+  "noaaForecast": false,
+  "slug": "usgs-03191982",
+  "noaaForecastPath": null,
+  "generatedAt": "2026-11-26T20:18:55.443Z"
+}

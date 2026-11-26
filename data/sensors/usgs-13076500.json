@@ -1,0 +1,22 @@
+{
+  "id": "usgs:13076500",
+  "key": "13076500",
+  "network": "USGS",
+  "country": "US",
+  "stationId": "13076500",
+  "name": "AMERICAN FALLS RES AT AMERICAN FALLS ID",
+  "waterbody": "AMERICAN FALLS RES AT AMERICAN FALLS ID",
+  "state": "ID",
+  "latitude": 42.779167,
+  "longitude": -112.879167,
+  "forecast": true,
+  "realtime": true,
+  "noaaLid": "AFRI1",
+  "noaaForecast": true,
+  "noaaWaterbody": "Eastern Idaho Reservoirs",
+  "noaaStatus": "no_flooding",
+  "noaaHydrographUrl": "https://water.noaa.gov/gauges/afri1",
+  "slug": "usgs-13076500",
+  "noaaForecastPath": "data/noaa-forecast/AFRI1.json",
+  "generatedAt": "2026-11-26T20:18:55.282Z"
+}

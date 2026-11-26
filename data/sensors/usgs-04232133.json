@@ -1,0 +1,22 @@
+{
+  "id": "usgs:04232133",
+  "key": "04232133",
+  "network": "USGS",
+  "country": "US",
+  "stationId": "04232133",
+  "name": "STERLING CR (LAKE AMERICA) AT NORTH FAIR HAVEN NY",
+  "waterbody": "STERLING CR (LAKE AMERICA) AT NORTH FAIR HAVEN NY",
+  "state": "NY",
+  "latitude": 43.34325,
+  "longitude": -76.698417,
+  "forecast": true,
+  "realtime": true,
+  "noaaLid": "FHVN6",
+  "noaaForecast": true,
+  "noaaWaterbody": "Sterling Creek",
+  "noaaStatus": "not_defined",
+  "noaaHydrographUrl": "https://water.noaa.gov/gauges/fhvn6",
+  "slug": "usgs-04232133",
+  "noaaForecastPath": "data/noaa-forecast/FHVN6.json",
+  "generatedAt": "2026-11-26T20:18:55.360Z"
+}

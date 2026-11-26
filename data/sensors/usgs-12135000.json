@@ -1,0 +1,22 @@
+{
+  "id": "usgs:12135000",
+  "key": "12135000",
+  "network": "USGS",
+  "country": "US",
+  "stationId": "12135000",
+  "name": "WALLACE RIVER AT GOLD BAR, WA",
+  "waterbody": "WALLACE RIVER AT GOLD BAR, WA",
+  "state": "WA",
+  "latitude": 47.863967,
+  "longitude": -121.682597,
+  "forecast": true,
+  "realtime": true,
+  "noaaLid": "WLCW1",
+  "noaaForecast": true,
+  "noaaWaterbody": "Wallace River",
+  "noaaStatus": "not_defined",
+  "noaaHydrographUrl": "https://water.noaa.gov/gauges/wlcw1",
+  "slug": "usgs-12135000",
+  "noaaForecastPath": "data/noaa-forecast/WLCW1.json",
+  "generatedAt": "2026-11-26T20:18:55.437Z"
+}

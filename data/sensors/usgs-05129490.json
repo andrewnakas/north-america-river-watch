@@ -1,0 +1,19 @@
+{
+  "id": "usgs:05129490",
+  "key": "05129490",
+  "network": "USGS",
+  "country": "US",
+  "stationId": "05129490",
+  "name": "RAINY RIVER AT VOYAGEUR WY INTERNATIONAL FALLS, MN",
+  "waterbody": "RAINY RIVER AT VOYAGEUR WY INTERNATIONAL FALLS, MN",
+  "state": "MN",
+  "latitude": 48.604936,
+  "longitude": -93.374606,
+  "forecast": false,
+  "realtime": true,
+  "noaaLid": null,
+  "noaaForecast": false,
+  "slug": "usgs-05129490",
+  "noaaForecastPath": null,
+  "generatedAt": "2026-11-26T20:18:55.320Z"
+}
